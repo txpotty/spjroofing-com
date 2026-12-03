@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://spjroofing.com/sitemap.xml
